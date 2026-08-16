@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-workspace: #f6f6f4;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f0f0ec;
+    --border-color: #e5e5e0;
+    --border-subtle: #eeeeea;
+    --text-primary: #1a1a19;
+    --text-secondary: #6e6e69;
+    --text-muted: #9e9e98;
+    --accent-olive: #4a5e4d;
+    --accent-olive-hover: #3d4f40;
+    --accent-olive-light: #f0f3f0;
+  }
+
+  body {
+    background-color: var(--bg-workspace);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8d8d2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b8b8b0;
+}
+
+/* Custom Range Input styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"]:focus {
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  background-color: #e5e5e0;
+  border-radius: 9999px;
+  height: 4px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -6px;
+  background-color: #ffffff;
+  border: 2px solid #4a5e4d;
+  border-radius: 50%;
+  height: 16px;
+  width: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.1s ease, border-color 0.1s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  border-color: #3d4f40;
+}
+
+input[type="range"]::-webkit-slider-thumb:active {
+  transform: scale(1.2);
+  background-color: #4a5e4d;
+}
+
+input[type="range"]::-moz-range-track {
+  background-color: #e5e5e0;
+  border-radius: 9999px;
+  height: 4px;
+}
+
+input[type="range"]::-moz-range-thumb {
+  background-color: #ffffff;
+  border: 2px solid #4a5e4d;
+  border-radius: 50%;
+  height: 16px;
+  width: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
